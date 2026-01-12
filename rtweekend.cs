@@ -22,7 +22,7 @@ namespace RayTracing
             return rng.NextDouble();
         }
 
-        // Returns a random real in [min, max)
+        // Returns random real in [min, max)
         public static double RandomDouble(double min, double max)
         {
             return min + (max - min) * RandomDouble();
